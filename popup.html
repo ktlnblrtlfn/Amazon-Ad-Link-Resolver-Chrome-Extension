@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Amazon Ad Resolver</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo-container">
+        <svg class="logo" viewBox="0 0 24 24" width="24" height="24">
+          <!-- Smile curve and shield icon combined -->
+          <path fill="#FF9900" d="M19.1 16.5C17.7 18.2 14.8 19 12 19s-5.7-.8-7.1-2.5c-.3-.3-.1-.7.3-.5 3 .9 7.3.9 10.3 0 .4-.2.6.2.3.5z"/>
+          <path fill="#E6E6E6" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 13h-2v-2h2v2zm0-4h-2V7h2v4z"/>
+        </svg>
+        <span class="title">Amazon Ad Resolver</span>
+      </div>
+      <span class="version">v1.0.0</span>
+    </div>
+    
+    <div class="status-bar">
+      <div class="status-indicator">
+        <span class="pulse"></span>
+        <span class="status-text">Aktif Koruma</span>
+      </div>
+    </div>
+    
+    <div class="divider"></div>
+    
+    <div class="stats-container">
+      <div class="counter-label">Çözülen Reklam Linki</div>
+      <div class="counter-value" id="bypass-count">0</div>
+      <div class="counter-sub">AdGuard engeline takılmadan direkt ürüne yönlendirildiniz.</div>
+    </div>
+    
+    <div class="footer">
+      <button id="reset-btn" class="btn btn-secondary">
+        <svg viewBox="0 0 24 24" width="14" height="14" style="vertical-align: middle;">
+          <path fill="currentColor" d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+        </svg>
+        Sıfırla
+      </button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
